@@ -1,0 +1,80 @@
+<svg viewBox="0 0 720 480" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Arial, sans-serif">
+  <title>研究生论文助手 — 能做什么</title>
+  <desc>展示grad-research-assistant skill五大核心功能的可视化地图</desc>
+
+  <!-- Background -->
+  <rect width="720" height="480" fill="#F8F7F4" rx="16"/>
+
+  <!-- Title area -->
+  <rect x="20" y="18" width="680" height="56" fill="#1B2B4B" rx="12"/>
+  <text x="360" y="38" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="bold" letter-spacing="1">🎓 研究生论文助手</text>
+  <text x="360" y="60" text-anchor="middle" fill="#A8BDD4" font-size="11">grad-research-assistant skill · 五大核心能力</text>
+
+  <!-- CENTER NODE -->
+  <circle cx="360" cy="252" r="44" fill="#1B2B4B"/>
+  <text x="360" y="247" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">论文</text>
+  <text x="360" y="264" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">助手</text>
+
+  <!-- CONNECTOR LINES -->
+  <line x1="325" y1="220" x2="246" y2="162" stroke="#CBD5E0" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="395" y1="220" x2="474" y2="162" stroke="#CBD5E0" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="395" y1="284" x2="474" y2="342" stroke="#CBD5E0" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="325" y1="284" x2="246" y2="342" stroke="#CBD5E0" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="404" y1="252" x2="530" y2="252" stroke="#CBD5E0" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <!-- CARD 1: 概念解释 (top-left) -->
+  <rect x="100" y="92" width="148" height="120" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="100" y="92" width="148" height="32" rx="10" fill="#FF8C42"/>
+  <rect x="100" y="108" width="148" height="16" fill="#FF8C42"/>
+  <text x="174" y="113" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">💡 概念解释</text>
+  <text x="174" y="140" text-anchor="middle" fill="#2D3748" font-size="10">听不懂的方法论</text>
+  <text x="174" y="156" text-anchor="middle" fill="#2D3748" font-size="10">→ 大白话 3 句话</text>
+  <rect x="116" y="166" width="116" height="22" rx="5" fill="#FFF3E8"/>
+  <text x="174" y="181" text-anchor="middle" fill="#FF8C42" font-size="9">"Granger检验是什么？"</text>
+  <text x="174" y="202" text-anchor="middle" fill="#718096" font-size="9">费曼法 / 极简三句话版</text>
+
+  <!-- CARD 2: 知识库 (top-right) -->
+  <rect x="472" y="92" width="148" height="120" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="472" y="92" width="148" height="32" rx="10" fill="#29B6F6"/>
+  <rect x="472" y="108" width="148" height="16" fill="#29B6F6"/>
+  <text x="546" y="113" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">📁 知识库建立</text>
+  <text x="546" y="140" text-anchor="middle" fill="#2D3748" font-size="10">帮你建文件夹结构</text>
+  <text x="546" y="156" text-anchor="middle" fill="#2D3748" font-size="10">文献 / 草稿 / 日志</text>
+  <rect x="488" y="166" width="116" height="22" rx="5" fill="#E8F7FF"/>
+  <text x="546" y="181" text-anchor="middle" fill="#29B6F6" font-size="9">"帮我建知识库"</text>
+  <text x="546" y="202" text-anchor="middle" fill="#718096" font-size="9">8个分类 · 开箱即用</text>
+
+  <!-- CARD 3: 答辩预案 (bottom-right) -->
+  <rect x="472" y="312" width="148" height="120" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="472" y="312" width="148" height="32" rx="10" fill="#E91E8C"/>
+  <rect x="472" y="328" width="148" height="16" fill="#E91E8C"/>
+  <text x="546" y="333" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">🎤 答辩预案</text>
+  <text x="546" y="360" text-anchor="middle" fill="#2D3748" font-size="10">预判老师会问什么</text>
+  <text x="546" y="376" text-anchor="middle" fill="#2D3748" font-size="10">写答辩陈述稿</text>
+  <rect x="488" y="386" width="116" height="22" rx="5" fill="#FDE8F4"/>
+  <text x="546" y="401" text-anchor="middle" fill="#E91E8C" font-size="9">"帮我准备答辩稿"</text>
+  <text x="546" y="422" text-anchor="middle" fill="#718096" font-size="9">开题 / 中期 / 毕业答辩</text>
+
+  <!-- CARD 4: 科研日志 (bottom-left) -->
+  <rect x="100" y="312" width="148" height="120" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="100" y="312" width="148" height="32" rx="10" fill="#2C5F2D"/>
+  <rect x="100" y="328" width="148" height="16" fill="#2C5F2D"/>
+  <text x="174" y="333" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">📓 科研日志</text>
+  <text x="174" y="360" text-anchor="middle" fill="#2D3748" font-size="10">记录每天做了什么</text>
+  <text x="174" y="376" text-anchor="middle" fill="#2D3748" font-size="10">弄懂了什么 卡在哪</text>
+  <rect x="116" y="386" width="116" height="22" rx="5" fill="#EAF4EA"/>
+  <text x="174" y="401" text-anchor="middle" fill="#2C5F2D" font-size="9">"记一下今天干了什么"</text>
+  <text x="174" y="422" text-anchor="middle" fill="#718096" font-size="9">标准模板 · 一句话触发</text>
+
+  <!-- CARD 5: 路径C归档 (right) -->
+  <rect x="536" y="218" width="148" height="68" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="536" y="218" width="148" height="28" rx="10" fill="#7C4DFF"/>
+  <rect x="536" y="232" width="148" height="14" fill="#7C4DFF"/>
+  <text x="610" y="237" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">🗂 路径C归档</text>
+  <text x="610" y="258" text-anchor="middle" fill="#2D3748" font-size="9">弄懂一个问题 → 自动存档</text>
+  <text x="610" y="271" text-anchor="middle" fill="#2D3748" font-size="9">追踪 + 预案 + 详细文件</text>
+
+  <!-- Bottom bar -->
+  <rect x="20" y="440" width="680" height="30" rx="8" fill="#1B2B4B" opacity="0.08"/>
+  <text x="360" y="460" text-anchor="middle" fill="#4A5568" font-size="10">▶ 安装后直接问 Claude："我是研究生，帮我整理研究思路" 就能开始</text>
+</svg>
